@@ -1,0 +1,10 @@
+{
+  "id": "engenharia-de-atributos",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 300,
+  "nome": "Engenharia de atributos",
+  "categoria": "Dados e IA",
+  "descricao": "Preparação e seleção das variáveis que alimentam um modelo.",
+  "contexto": "Seleção de variáveis preditoras no TCC."
+}

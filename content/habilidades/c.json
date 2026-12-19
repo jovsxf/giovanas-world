@@ -1,0 +1,10 @@
+{
+  "id": "c",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 50,
+  "nome": "C",
+  "categoria": "Linguagens",
+  "descricao": "Linguagem de baixo nível, base para entender memória e sistemas.",
+  "contexto": "Disciplinas de Algoritmos 1, 2 e 3 na faculdade."
+}

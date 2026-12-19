@@ -1,0 +1,29 @@
+{
+  "id": "cp2ejr",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 20,
+  "nome": "CP2eJR",
+  "organizacao": null,
+  "funcao": "Assessora de Desenvolvimento",
+  "tipo": "academica",
+  "periodo": {
+    "inicio": "2022-10",
+    "fim": "2023-10",
+    "atual": false
+  },
+  "descricao": null,
+  "atividades": [
+    "Levantamento de requisitos",
+    "Atendimento a clientes",
+    "Acompanhamento de projetos em equipe multidisciplinar"
+  ],
+  "responsabilidades": [],
+  "aprendizados": [
+    "Transformar a necessidade do cliente em requisitos claros",
+    "Conversar com clientes e alinhar expectativas",
+    "Trabalhar em equipe multidisciplinar e acompanhar prazos"
+  ],
+  "tecnologias": [],
+  "links": []
+}

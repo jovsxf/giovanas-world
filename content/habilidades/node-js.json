@@ -1,0 +1,10 @@
+{
+  "id": "node-js",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 70,
+  "nome": "Node.js",
+  "categoria": "Backend",
+  "descricao": "Execução de JavaScript no servidor.",
+  "contexto": null
+}

@@ -1,0 +1,10 @@
+{
+  "id": "react",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 120,
+  "nome": "React",
+  "categoria": "Frontend",
+  "descricao": "Biblioteca para construir interfaces com componentes.",
+  "contexto": "Interface deste jogo: diálogos, janelas e menus."
+}

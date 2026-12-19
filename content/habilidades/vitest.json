@@ -1,0 +1,10 @@
+{
+  "id": "vitest",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 195,
+  "nome": "Vitest",
+  "categoria": "Testes",
+  "descricao": "Ferramenta de testes rápida, integrada ao Vite.",
+  "contexto": "Testes de unidade do Sistema PACHECO! e deste jogo."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "apis-rest",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 100,
+  "nome": "APIs REST",
+  "categoria": "Backend",
+  "descricao": "Comunicação entre sistemas por recursos e métodos HTTP.",
+  "contexto": "Backend do OT-SRS."
+}

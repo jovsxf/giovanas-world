@@ -1,0 +1,10 @@
+{
+  "id": "postgresql",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 150,
+  "nome": "PostgreSQL",
+  "categoria": "Bancos de dados",
+  "descricao": "Banco de dados relacional de código aberto.",
+  "contexto": null
+}

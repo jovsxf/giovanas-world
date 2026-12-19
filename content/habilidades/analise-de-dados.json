@@ -1,0 +1,10 @@
+{
+  "id": "analise-de-dados",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 290,
+  "nome": "Análise de dados",
+  "categoria": "Dados e IA",
+  "descricao": "Exploração e interpretação de dados para responder perguntas.",
+  "contexto": null
+}

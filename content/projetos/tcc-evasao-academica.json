@@ -1,0 +1,57 @@
+{
+  "id": "tcc-evasao-academica",
+  "ativo": true,
+  "destaque": true,
+  "ordem": 10,
+  "nome": "Predição do risco de evasão acadêmica com Machine Learning",
+  "contexto": "Trabalho de Conclusão de Curso em trio, com nota máxima",
+  "periodo": {
+    "inicio": null,
+    "fim": null,
+    "atual": false
+  },
+  "objetivo": "Investigar padrões associados à evasão acadêmica.",
+  "descricao": "Projeto de pesquisa que utiliza dados acadêmicos e técnicas de Machine Learning.",
+  "tecnologias": [
+    "Python",
+    "pandas",
+    "scikit-learn",
+    "XGBoost",
+    "Optuna",
+    "pytest",
+    "Machine Learning",
+    "Análise de dados",
+    "Regressão Logística",
+    "Random Forest",
+    "Avaliação de modelos"
+  ],
+  "participacao": null,
+  "contribuicoes": [
+    "Preparação, análise e validação dos dados",
+    "Seleção de variáveis preditoras",
+    "Treinamento e comparação de modelos",
+    "Análises de sensibilidade e discussão metodológica",
+    "Avaliação por Recall, F1-score e ROC-AUC"
+  ],
+  "funcionalidades": [],
+  "desafios": [],
+  "aprendizados": [
+    "A qualidade de um projeto de ciência de dados depende não apenas do modelo escolhido, mas também das decisões sobre os dados, as variáveis e os critérios de validação."
+  ],
+  "imagens": [
+    {
+      "arquivo": "conteudo/tcc-importancia-variaveis.png",
+      "descricao": "Gráfico de barras com a importância de cada variável no modelo Random Forest; o coeficiente de rendimento no semestre é a mais importante"
+    },
+    {
+      "arquivo": "conteudo/tcc-evasao-por-periodo.png",
+      "descricao": "Gráfico de barras com a porcentagem de observações que antecedem uma evasão por período curricular, maior nos primeiros períodos"
+    },
+    {
+      "arquivo": "conteudo/tcc-trajetoria-coeficiente.png",
+      "descricao": "Gráfico de linhas mostrando a queda do coeficiente de rendimento médio nos três semestres antes da saída do curso"
+    }
+  ],
+  "links": [],
+  "observacao": "O repositório deste projeto é privado. Os gráficos são do artigo e mostram apenas dados agregados."
+}

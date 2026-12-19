@@ -1,0 +1,10 @@
+{
+  "id": "java",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 20,
+  "nome": "Java",
+  "categoria": "Linguagens",
+  "descricao": "Linguagem orientada a objetos, comum em sistemas corporativos e back-end.",
+  "contexto": null
+}

@@ -1,0 +1,30 @@
+{
+  "id": "programa-1-0",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 10,
+  "nome": "Programação 1.0",
+  "organizacao": null,
+  "funcao": null,
+  "tipo": "academica",
+  "periodo": {
+    "inicio": "2022-02",
+    "fim": "2023-03",
+    "atual": false
+  },
+  "descricao": "Ensino de fundamentos de programação em Python para estudantes do Ensino Médio.",
+  "atividades": [
+    "Desenvolvimento de atividades de aprendizagem",
+    "Acompanhamento dos alunos"
+  ],
+  "responsabilidades": [],
+  "aprendizados": [
+    "Explicar conceitos de programação de um jeito simples, para quem está começando",
+    "Adaptar as atividades ao ritmo e às dúvidas de cada aluno",
+    "Firmar a lógica de programação e os fundamentos de Python ao ensiná-los"
+  ],
+  "tecnologias": [
+    "Python"
+  ],
+  "links": []
+}

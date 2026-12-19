@@ -1,0 +1,26 @@
+[
+  {
+    "id": "linkedin",
+    "rotulo": "LinkedIn",
+    "descricao": "Trajetória e contatos profissionais",
+    "url": "https://www.linkedin.com/in/giovana-fonseca-0a2768182"
+  },
+  {
+    "id": "github",
+    "rotulo": "GitHub",
+    "descricao": "Código e repositórios públicos",
+    "url": "https://github.com/jovsxf"
+  },
+  {
+    "id": "email",
+    "rotulo": "E-mail",
+    "descricao": "Para conversar diretamente",
+    "url": "mailto:giovanafnseca@gmail.com"
+  },
+  {
+    "id": "curriculo",
+    "rotulo": "Currículo em PDF",
+    "descricao": "Versão completa para baixar",
+    "url": "conteudo/curriculo-giovana-fonseca.pdf"
+  }
+]

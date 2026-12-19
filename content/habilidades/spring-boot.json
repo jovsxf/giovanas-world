@@ -1,0 +1,10 @@
+{
+  "id": "spring-boot",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 90,
+  "nome": "Spring Boot",
+  "categoria": "Backend",
+  "descricao": "Framework Java para criar aplicações e APIs prontas para produção.",
+  "contexto": null
+}

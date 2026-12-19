@@ -1,0 +1,10 @@
+{
+  "id": "docker",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 220,
+  "nome": "Docker",
+  "categoria": "DevOps",
+  "descricao": "Empacota aplicações com tudo de que precisam para rodar.",
+  "contexto": "Supabase local no ambiente de desenvolvimento do Sistema PACHECO!."
+}

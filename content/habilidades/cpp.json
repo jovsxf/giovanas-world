@@ -1,0 +1,10 @@
+{
+  "id": "cpp",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 60,
+  "nome": "C++",
+  "categoria": "Linguagens",
+  "descricao": "Extensão de C com orientação a objetos e foco em desempenho.",
+  "contexto": "Disciplinas de Algoritmos 1, 2 e 3 na faculdade."
+}

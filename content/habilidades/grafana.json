@@ -1,0 +1,10 @@
+{
+  "id": "grafana",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 270,
+  "nome": "Grafana",
+  "categoria": "Monitoramento",
+  "descricao": "Painéis para acompanhar métricas em tempo real.",
+  "contexto": null
+}

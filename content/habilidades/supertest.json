@@ -1,0 +1,10 @@
+{
+  "id": "supertest",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 200,
+  "nome": "Supertest",
+  "categoria": "Testes",
+  "descricao": "Testes de APIs HTTP em Node.js.",
+  "contexto": null
+}

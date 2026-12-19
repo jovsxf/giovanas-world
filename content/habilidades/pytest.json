@@ -1,0 +1,10 @@
+{
+  "id": "pytest",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 210,
+  "nome": "pytest",
+  "categoria": "Testes",
+  "descricao": "Ferramenta de testes automatizados em Python.",
+  "contexto": "Testes do pipeline de dados e dos modelos do TCC."
+}

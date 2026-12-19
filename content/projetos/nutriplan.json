@@ -1,0 +1,58 @@
+{
+  "id": "nutriplan",
+  "ativo": true,
+  "destaque": true,
+  "ordem": 40,
+  "nome": "NutriPlan",
+  "contexto": "Aplicação web fullstack, projeto em equipe",
+  "disciplina": "Engenharia de Software",
+  "periodo": {
+    "inicio": null,
+    "fim": null,
+    "atual": false
+  },
+  "objetivo": null,
+  "descricao": "Aplicação voltada ao gerenciamento de refeições.",
+  "tecnologias": [
+    "Spring Boot",
+    "Java",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "MySQL",
+    "JUnit",
+    "Mockito",
+    "Jenkins",
+    "Cypress"
+  ],
+  "participacao": null,
+  "contribuicoes": [
+    "Desenvolvimento de funcionalidades da aplicação",
+    "Integração entre frontend e backend",
+    "Pipeline de CI/CD com Jenkins",
+    "Testes automatizados com Cypress"
+  ],
+  "funcionalidades": [
+    "Autenticação",
+    "Dashboard",
+    "APIs"
+  ],
+  "desafios": [],
+  "aprendizados": [],
+  "imagens": [
+    {
+      "arquivo": "conteudo/nutriplan-dashboard.png",
+      "descricao": "Dashboard do NutriPlan com calorias e macronutrientes do dia e gráfico de distribuição"
+    },
+    {
+      "arquivo": "conteudo/nutriplan-nova-refeicao.png",
+      "descricao": "Formulário para adicionar uma refeição, com alimentos, quantidades e totais calculados"
+    },
+    {
+      "arquivo": "conteudo/nutriplan-historico.png",
+      "descricao": "Histórico de refeições com filtros e os alimentos de cada refeição"
+    }
+  ],
+  "links": [],
+  "observacao": "As telas usam dados de teste."
+}

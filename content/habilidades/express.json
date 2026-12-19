@@ -1,0 +1,10 @@
+{
+  "id": "express",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 80,
+  "nome": "Express",
+  "categoria": "Backend",
+  "descricao": "Framework enxuto para criar servidores e APIs em Node.js.",
+  "contexto": null
+}

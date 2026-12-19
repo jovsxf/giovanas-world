@@ -1,0 +1,10 @@
+{
+  "id": "javascript",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 30,
+  "nome": "JavaScript",
+  "categoria": "Linguagens",
+  "descricao": "Linguagem que dá comportamento às páginas da web.",
+  "contexto": null
+}

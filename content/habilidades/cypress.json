@@ -1,0 +1,10 @@
+{
+  "id": "cypress",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 180,
+  "nome": "Cypress",
+  "categoria": "Testes",
+  "descricao": "Ferramenta de testes de ponta a ponta, executados no navegador.",
+  "contexto": "Testes automatizados deste jogo."
+}

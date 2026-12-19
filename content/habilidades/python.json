@@ -1,0 +1,10 @@
+{
+  "id": "python",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 10,
+  "nome": "Python",
+  "categoria": "Linguagens",
+  "descricao": "Linguagem de uso geral, muito presente em automação, dados e ensino de programação.",
+  "contexto": null
+}

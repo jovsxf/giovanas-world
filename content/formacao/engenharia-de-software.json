@@ -1,0 +1,15 @@
+{
+  "id": "engenharia-de-software",
+  "ativo": true,
+  "destaque": true,
+  "ordem": 10,
+  "nome": "Bacharelado em Engenharia de Software",
+  "instituicao": "Instituto Nacional de Telecomunicações (Inatel)",
+  "periodo": {
+    "inicio": "2022",
+    "fim": "2026",
+    "atual": false
+  },
+  "descricao": "Santa Rita do Sapucaí, MG.",
+  "documento": null
+}

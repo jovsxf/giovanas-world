@@ -1,0 +1,10 @@
+{
+  "id": "github",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 360,
+  "nome": "GitHub",
+  "categoria": "Ferramentas",
+  "descricao": "Plataforma para hospedar repositórios e colaborar.",
+  "contexto": null
+}

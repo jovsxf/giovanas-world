@@ -1,0 +1,10 @@
+{
+  "id": "ci-cd",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 250,
+  "nome": "CI/CD",
+  "categoria": "DevOps",
+  "descricao": "Integração e entrega contínuas: cada mudança é verificada e preparada para publicação.",
+  "contexto": "Pipelines com GitHub Actions no Agenda Fácil e no Sistema PACHECO!, e com Jenkins no NutriPlan."
+}

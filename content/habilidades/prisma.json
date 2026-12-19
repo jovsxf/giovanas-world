@@ -1,0 +1,10 @@
+{
+  "id": "prisma",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 110,
+  "nome": "Prisma",
+  "categoria": "Backend",
+  "descricao": "Acesso ao banco de dados com tipos e migrações.",
+  "contexto": null
+}

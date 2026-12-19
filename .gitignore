@@ -1,0 +1,8 @@
+node_modules
+dist
+.lixeira
+__pycache__
+cypress/screenshots
+cypress/videos
+*.local
+.claude

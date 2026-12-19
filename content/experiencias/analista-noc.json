@@ -1,0 +1,34 @@
+{
+  "id": "analista-noc",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 40,
+  "nome": "Dot a Dot Telecomunicações",
+  "organizacao": null,
+  "funcao": "Analista NOC",
+  "tipo": "profissional",
+  "periodo": {
+    "inicio": "2026-02",
+    "fim": "2026-09",
+    "atual": false
+  },
+  "descricao": null,
+  "atividades": [
+    "Monitoramento de serviços em produção com Zabbix e Grafana",
+    "Investigação de falhas e tratamento de incidentes",
+    "Acompanhamento de resolução junto a equipes técnicas, clientes e parceiros",
+    "Documentação de ocorrências e procedimentos técnicos"
+  ],
+  "responsabilidades": [],
+  "aprendizados": [
+    "Investigar falhas com método, mesmo sob pressão",
+    "Ler métricas e alertas para chegar à causa de um problema",
+    "Documentar incidentes para a equipe resolver mais rápido da próxima vez",
+    "Explicar problemas técnicos a clientes e parceiros"
+  ],
+  "tecnologias": [
+    "Zabbix",
+    "Grafana"
+  ],
+  "links": []
+}

@@ -1,0 +1,51 @@
+{
+  "id": "ot-srs",
+  "ativo": true,
+  "destaque": true,
+  "ordem": 20,
+  "nome": "OT-SRS: Plataforma de Indicadores Turísticos",
+  "contexto": "Projeto em equipe",
+  "disciplina": "Tópicos Especiais",
+  "periodo": {
+    "inicio": null,
+    "fim": null,
+    "atual": false
+  },
+  "objetivo": null,
+  "descricao": "Desenvolvimento backend de uma plataforma web com APIs REST, regras de negócio, validações e integração com banco de dados relacional.",
+  "tecnologias": [
+    "Node.js",
+    "Express",
+    "PostgreSQL",
+    "Prisma",
+    "Docker",
+    "Jest",
+    "Supertest"
+  ],
+  "participacao": null,
+  "contribuicoes": [
+    "Desenvolvimento de funcionalidades backend",
+    "Integração com PostgreSQL utilizando Prisma",
+    "Implementação de validações e regras de negócio",
+    "Testes automatizados de API"
+  ],
+  "funcionalidades": [],
+  "desafios": [],
+  "aprendizados": [],
+  "imagens": [
+    {
+      "arquivo": "conteudo/ot-srs-portal.png",
+      "descricao": "Página inicial do portal do Observatório do Turismo de Santa Rita do Sapucaí, com os indicadores em destaque"
+    },
+    {
+      "arquivo": "conteudo/ot-srs-dashboard.png",
+      "descricao": "Dashboard público da plataforma, com filtros por período e setor e os indicadores turísticos"
+    },
+    {
+      "arquivo": "conteudo/ot-srs-painel-gestao.png",
+      "descricao": "Painel de gestão municipal, com a lista de indicadores cadastrados e seus status de publicação"
+    }
+  ],
+  "links": [],
+  "observacao": "As telas usam dados de teste."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "machine-learning",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 280,
+  "nome": "Machine Learning",
+  "categoria": "Dados e IA",
+  "descricao": "Técnicas que aprendem padrões a partir de dados.",
+  "contexto": null
+}

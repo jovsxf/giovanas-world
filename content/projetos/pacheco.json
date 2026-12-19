@@ -1,0 +1,77 @@
+{
+  "id": "pacheco",
+  "ativo": true,
+  "destaque": true,
+  "ordem": 5,
+  "nome": "Sistema de gestão PACHECO!",
+  "contexto": "Sistema interno para a PACHECO! Efeitos Especiais, projeto individual para cliente real",
+  "periodo": {
+    "inicio": "2026-12",
+    "fim": null,
+    "atual": true
+  },
+  "objetivo": "Reunir num só sistema a operação de uma empresa de efeitos especiais para eventos: agenda, equipes, estoque, orçamentos, contratos e financeiro.",
+  "descricao": "Aplicação web fullstack com área da gestão e área dos funcionários. Organiza os eventos do orçamento ao pagamento, escala equipes e veículos, controla equipamentos e insumos e gera relatórios. Funciona também como app instalável no celular.",
+  "tecnologias": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Supabase",
+    "PostgreSQL",
+    "Docker",
+    "Tailwind CSS",
+    "Playwright",
+    "Vitest",
+    "pgTAP",
+    "GitHub Actions"
+  ],
+  "participacao": "Desenvolvedora única: levantamento de requisitos com o cliente, arquitetura, banco de dados, frontend, backend, testes e entrega.",
+  "contribuicoes": [
+    "Arquitetura e modelagem do banco em PostgreSQL, com 40 migrations versionadas",
+    "Controle de acesso por perfil direto no banco, com Row Level Security",
+    "Entrega em etapas e sete rodadas de ajustes pedidos pelo cliente",
+    "Testes de unidade (Vitest), do banco e das permissões (pgTAP) e ponta a ponta (Playwright) em três tamanhos de tela",
+    "Ambiente de desenvolvimento com o Supabase local em Docker e publicação com o app na Hostinger e o banco no Supabase Cloud",
+    "Pipeline de CI com GitHub Actions e backup automático",
+    "Auditoria de segurança em 20 itens, com as correções aplicadas"
+  ],
+  "funcionalidades": [
+    "Agenda geral por mês, semana e dia, com checagem de conflito de equipe e veículo",
+    "Ficha de serviço de cada evento, com equipe, veículos, itens e histórico de alterações",
+    "Estoque de equipamentos e insumos",
+    "Orçamentos e contratos em PDF",
+    "Financeiro, custos de logística e diárias da equipe",
+    "Relatórios em PDF e Excel, com gráficos",
+    "Notificações push",
+    "App instalável (PWA) com checklist que funciona sem internet"
+  ],
+  "desafios": [
+    "A auditoria de segurança encontrou views do banco que aceitavam escrita e deixavam um funcionário alterar o cadastro de outro, passando por cima do RLS. As views passaram a ser só leitura e ganharam testes de permissão",
+    "Manter o checklist do evento funcionando no local, mesmo sem internet"
+  ],
+  "aprendizados": [],
+  "imagens": [
+    {
+      "arquivo": "conteudo/pacheco-agenda.png",
+      "descricao": "Agenda do mês no Sistema PACHECO!, com os eventos marcados por status"
+    },
+    {
+      "arquivo": "conteudo/pacheco-ficha.png",
+      "descricao": "Ficha de um evento, com contratante, local, orçamento, financeiro e equipe escalada"
+    },
+    {
+      "arquivo": "conteudo/pacheco-orcamento.png",
+      "descricao": "Orçamento aprovado, com equipamentos, insumos, serviços e a previsão do tempo para o dia do evento"
+    },
+    {
+      "arquivo": "conteudo/pacheco-financeiro.png",
+      "descricao": "Financeiro do mês, com resumo de recebidos, pagos e saldo e a lista de contas a pagar e receber"
+    },
+    {
+      "arquivo": "conteudo/pacheco-celular-ficha.png",
+      "descricao": "Ficha do evento na versão para celular, com navegação inferior"
+    }
+  ],
+  "links": [],
+  "observacao": "O repositório deste projeto é privado, porque contém as regras de negócio do cliente. As telas usam dados fictícios. O sistema segue em desenvolvimento."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "git",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 350,
+  "nome": "Git",
+  "categoria": "Ferramentas",
+  "descricao": "Controle de versão do código.",
+  "contexto": null
+}

@@ -1,0 +1,10 @@
+{
+  "id": "ingles",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 390,
+  "nome": "Inglês",
+  "categoria": "Idiomas",
+  "descricao": "Avançado.",
+  "contexto": null
+}

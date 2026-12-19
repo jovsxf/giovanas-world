@@ -1,0 +1,10 @@
+{
+  "id": "arquitetura-de-software",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 340,
+  "nome": "Arquitetura de software",
+  "categoria": "Fundamentos",
+  "descricao": "Organização das partes de um sistema e de como elas se relacionam.",
+  "contexto": "Estudado em disciplina própria na graduação em Engenharia de Software."
+}

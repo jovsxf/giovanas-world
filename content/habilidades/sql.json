@@ -1,0 +1,10 @@
+{
+  "id": "sql",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 170,
+  "nome": "SQL",
+  "categoria": "Bancos de dados",
+  "descricao": "Linguagem para consultar e manipular bancos de dados relacionais.",
+  "contexto": null
+}

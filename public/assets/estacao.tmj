@@ -1,0 +1,642 @@
+{
+ "type": "map",
+ "version": "1.10",
+ "tiledversion": "1.11.0",
+ "orientation": "orthogonal",
+ "renderorder": "right-down",
+ "infinite": false,
+ "width": 21,
+ "height": 14,
+ "tilewidth": 16,
+ "tileheight": 16,
+ "nextlayerid": 8,
+ "nextobjectid": 43,
+ "tilesets": [],
+ "layers": [
+  {
+   "id": 1,
+   "name": "fundo",
+   "type": "imagelayer",
+   "image": "estacao.png",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 2,
+   "name": "objetos",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 1,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "portao_linkedin",
+     "type": "objeto",
+     "x": 34,
+     "y": 106,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 2,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "portao_github",
+     "type": "objeto",
+     "x": 78,
+     "y": 106,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 3,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "portao_email",
+     "type": "objeto",
+     "x": 258,
+     "y": 106,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 4,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "portao_curriculo",
+     "type": "objeto",
+     "x": 302,
+     "y": 106,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 5,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "guiche",
+     "type": "objeto",
+     "x": 168,
+     "y": 118,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 6,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "banco",
+     "type": "objeto",
+     "x": 70,
+     "y": 170,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 7,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "banco",
+     "type": "objeto",
+     "x": 262,
+     "y": 170,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 8,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "mala0",
+     "type": "objeto",
+     "x": 98,
+     "y": 170,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 9,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "mala1",
+     "type": "objeto",
+     "x": 232,
+     "y": 172,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 10,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "planta1",
+     "type": "objeto",
+     "x": 22,
+     "y": 206,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 11,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "planta1",
+     "type": "objeto",
+     "x": 314,
+     "y": 206,
+     "point": true,
+     "properties": []
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 3,
+   "name": "colisoes",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 12,
+     "rotation": 0,
+     "visible": true,
+     "width": 336,
+     "height": 60,
+     "name": "",
+     "type": "colisao",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": 13,
+     "rotation": 0,
+     "visible": true,
+     "width": 36,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 60,
+     "y": 92
+    },
+    {
+     "id": 14,
+     "rotation": 0,
+     "visible": true,
+     "width": 36,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 16,
+     "y": 92
+    },
+    {
+     "id": 15,
+     "rotation": 0,
+     "visible": true,
+     "width": 36,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 240,
+     "y": 92
+    },
+    {
+     "id": 16,
+     "rotation": 0,
+     "visible": true,
+     "width": 36,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 284,
+     "y": 92
+    },
+    {
+     "id": 17,
+     "rotation": 0,
+     "visible": true,
+     "width": 28,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 288,
+     "y": 104
+    },
+    {
+     "id": 18,
+     "rotation": 0,
+     "visible": true,
+     "width": 28,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 244,
+     "y": 104
+    },
+    {
+     "id": 19,
+     "rotation": 0,
+     "visible": true,
+     "width": 28,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 20,
+     "y": 104
+    },
+    {
+     "id": 20,
+     "rotation": 0,
+     "visible": true,
+     "width": 28,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 64,
+     "y": 104
+    },
+    {
+     "id": 21,
+     "rotation": 0,
+     "visible": true,
+     "width": 88,
+     "height": 24,
+     "name": "",
+     "type": "colisao",
+     "x": 124,
+     "y": 96
+    },
+    {
+     "id": 22,
+     "rotation": 0,
+     "visible": true,
+     "width": 20,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 88,
+     "y": 164
+    },
+    {
+     "id": 23,
+     "rotation": 0,
+     "visible": true,
+     "width": 28,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 56,
+     "y": 160
+    },
+    {
+     "id": 24,
+     "rotation": 0,
+     "visible": true,
+     "width": 28,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 248,
+     "y": 160
+    },
+    {
+     "id": 25,
+     "rotation": 0,
+     "visible": true,
+     "width": 16,
+     "height": 8,
+     "name": "",
+     "type": "colisao",
+     "x": 224,
+     "y": 164
+    },
+    {
+     "id": 26,
+     "rotation": 0,
+     "visible": true,
+     "width": 12,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 92,
+     "y": 168
+    },
+    {
+     "id": 27,
+     "rotation": 0,
+     "visible": true,
+     "width": 12,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 308,
+     "y": 196
+    },
+    {
+     "id": 28,
+     "rotation": 0,
+     "visible": true,
+     "width": 12,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 16,
+     "y": 196
+    },
+    {
+     "id": 29,
+     "rotation": 0,
+     "visible": true,
+     "width": 8,
+     "height": 156,
+     "name": "",
+     "type": "colisao",
+     "x": 328,
+     "y": 60
+    },
+    {
+     "id": 30,
+     "rotation": 0,
+     "visible": true,
+     "width": 8,
+     "height": 156,
+     "name": "",
+     "type": "colisao",
+     "x": 0,
+     "y": 60
+    },
+    {
+     "id": 31,
+     "rotation": 0,
+     "visible": true,
+     "width": 152,
+     "height": 8,
+     "name": "",
+     "type": "colisao",
+     "x": 0,
+     "y": 216
+    },
+    {
+     "id": 32,
+     "rotation": 0,
+     "visible": true,
+     "width": 152,
+     "height": 8,
+     "name": "",
+     "type": "colisao",
+     "x": 184,
+     "y": 216
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 4,
+   "name": "interacoes",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 33,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "linkedin",
+     "type": "link",
+     "x": 34,
+     "y": 114,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 20
+      }
+     ]
+    },
+    {
+     "id": 34,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "github",
+     "type": "link",
+     "x": 78,
+     "y": 114,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 20
+      }
+     ]
+    },
+    {
+     "id": 35,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "email",
+     "type": "link",
+     "x": 258,
+     "y": 114,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 20
+      }
+     ]
+    },
+    {
+     "id": 36,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "curriculo",
+     "type": "link",
+     "x": 302,
+     "y": 114,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 20
+      }
+     ]
+    },
+    {
+     "id": 37,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "contato",
+     "type": "janela",
+     "x": 168,
+     "y": 126,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 26
+      }
+     ]
+    },
+    {
+     "id": 38,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "baixo@70,169,171",
+     "type": "assento",
+     "x": 70,
+     "y": 178,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 12
+      }
+     ]
+    },
+    {
+     "id": 39,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "baixo@262,169,171",
+     "type": "assento",
+     "x": 262,
+     "y": 178,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 12
+      }
+     ]
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 5,
+   "name": "moradores",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 40,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "helena",
+     "type": "helena",
+     "x": 226,
+     "y": 126,
+     "point": true,
+     "properties": []
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 6,
+   "name": "entradas",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 41,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "porta",
+     "type": "entrada",
+     "x": 168,
+     "y": 204,
+     "point": true
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 7,
+   "name": "portas",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 42,
+     "rotation": 0,
+     "visible": true,
+     "width": 32,
+     "height": 11,
+     "name": "vila",
+     "type": "porta",
+     "x": 152,
+     "y": 213
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  }
+ ]
+}

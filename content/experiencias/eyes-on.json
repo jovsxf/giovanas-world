@@ -1,0 +1,29 @@
+{
+  "id": "eyes-on",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 30,
+  "nome": "Eyes On",
+  "organizacao": null,
+  "funcao": "Bolsista de Pesquisa e Desenvolvimento",
+  "tipo": "academica",
+  "periodo": {
+    "inicio": "2024-01",
+    "fim": "2024-09",
+    "atual": false
+  },
+  "descricao": "Software de tecnologia assistiva com rastreamento ocular baseado em IA. Projeto premiado com o 1º lugar na categoria Impacto Social da FETIN.",
+  "atividades": [
+    "Desenvolvimento do frontend",
+    "Participação em pesquisa aplicada e avaliação da solução"
+  ],
+  "responsabilidades": [],
+  "aprendizados": [
+    "Pensar a interface a partir de quem tem dificuldade de usar o computador",
+    "Integrar o frontend a uma solução com inteligência artificial",
+    "Avaliar uma solução com o método da pesquisa aplicada",
+    "Apresentar o projeto e defender as escolhas técnicas na FETIN"
+  ],
+  "tecnologias": [],
+  "links": []
+}

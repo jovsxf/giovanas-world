@@ -1,0 +1,10 @@
+{
+  "id": "estruturas-de-dados",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 320,
+  "nome": "Estruturas de dados",
+  "categoria": "Fundamentos",
+  "descricao": "Formas de organizar informações para usá-las com eficiência.",
+  "contexto": "Estudado em disciplina própria na graduação em Engenharia de Software."
+}

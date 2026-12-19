@@ -1,0 +1,10 @@
+{
+  "id": "algoritmos",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 310,
+  "nome": "Algoritmos",
+  "categoria": "Fundamentos",
+  "descricao": "Passos bem definidos para resolver um problema.",
+  "contexto": "Disciplinas de Algoritmos 1, 2 e 3 na faculdade, em C e C++."
+}

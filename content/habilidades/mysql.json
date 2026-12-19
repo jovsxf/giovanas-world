@@ -1,0 +1,10 @@
+{
+  "id": "mysql",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 160,
+  "nome": "MySQL",
+  "categoria": "Bancos de dados",
+  "descricao": "Banco de dados relacional muito usado na web.",
+  "contexto": null
+}

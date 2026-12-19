@@ -1,0 +1,10 @@
+{
+  "id": "github-actions",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 230,
+  "nome": "GitHub Actions",
+  "categoria": "DevOps",
+  "descricao": "Automação de testes, builds e entregas a partir do repositório.",
+  "contexto": "CI do Sistema PACHECO! (lint, tipos, testes e build a cada PR) e do Agenda Fácil."
+}

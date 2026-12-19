@@ -1,0 +1,10 @@
+{
+  "id": "zabbix",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 260,
+  "nome": "Zabbix",
+  "categoria": "Monitoramento",
+  "descricao": "Monitoramento de redes, servidores e serviços.",
+  "contexto": null
+}

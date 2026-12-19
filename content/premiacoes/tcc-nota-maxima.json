@@ -1,0 +1,11 @@
+{
+  "id": "tcc-nota-maxima",
+  "ativo": true,
+  "destaque": true,
+  "ordem": 20,
+  "nome": "Nota máxima no TCC",
+  "instituicao": "Inatel",
+  "data": null,
+  "descricao": "Trabalho sobre predição do risco de evasão acadêmica com Machine Learning.",
+  "documento": null
+}

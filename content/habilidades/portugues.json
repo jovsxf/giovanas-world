@@ -1,0 +1,10 @@
+{
+  "id": "portugues",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 380,
+  "nome": "Português",
+  "categoria": "Idiomas",
+  "descricao": null,
+  "contexto": null
+}

@@ -1,0 +1,10 @@
+{
+  "id": "jenkins",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 240,
+  "nome": "Jenkins",
+  "categoria": "DevOps",
+  "descricao": "Servidor de automação para integração e entrega contínuas.",
+  "contexto": null
+}

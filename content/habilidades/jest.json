@@ -1,0 +1,10 @@
+{
+  "id": "jest",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 190,
+  "nome": "Jest",
+  "categoria": "Testes",
+  "descricao": "Ferramenta de testes automatizados em JavaScript.",
+  "contexto": null
+}

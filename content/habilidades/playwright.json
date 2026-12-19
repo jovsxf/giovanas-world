@@ -1,0 +1,10 @@
+{
+  "id": "playwright",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 196,
+  "nome": "Playwright",
+  "categoria": "Testes",
+  "descricao": "Automação de navegador para testes de ponta a ponta.",
+  "contexto": "Testes ponta a ponta do Sistema PACHECO! em três tamanhos de tela."
+}

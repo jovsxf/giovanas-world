@@ -1,0 +1,187 @@
+{
+  "giovana": {
+    "nome": "Giovana",
+    "falas": [
+      "Oi! Eu sou a Giovana. Que bom que você veio me visitar!",
+      "Sou engenheira de software. Gosto de investigar um problema até entender a causa dele.",
+      "No computador da mesa você descobre mais sobre mim. Os projetos ficam na oficina e os contatos, na estação.",
+      "Ah, e repare na estante: literatura brasileira é uma das minhas paixões."
+    ]
+  },
+  "iris": {
+    "nome": "Dona Íris",
+    "falas": [
+      "Bom dia! Eu cuido das hortênsias da praça.",
+      "Jardim é como software: se você não rega, ele envelhece.",
+      "A Giovana mora na casa a noroeste da praça. Pode bater, ela adora visita."
+    ]
+  },
+  "luna": {
+    "nome": "Luna",
+    "falas": [
+      "Oi! Veio conhecer a Giovana?",
+      "Se estiver com pressa, aperte M: o mapa leva você direto a qualquer lugar.",
+      "Se não estiver, dê uma volta. As flores caem devagar por aqui."
+    ]
+  },
+  "teo": {
+    "nome": "Téo",
+    "falas": [
+      "Estou aprendendo Python! Meu primeiro programa disse “Olá, mundo”.",
+      "O mundo ainda não respondeu. Acho que faltou um input."
+    ]
+  },
+  "nina": {
+    "nome": "Nina",
+    "falas": [
+      "Psiu... estou pescando bugs.",
+      "O segredo é paciência. E um bom caso de teste."
+    ]
+  },
+  "caio": {
+    "nome": "Otávio",
+    "falas": [
+      "Próxima parada: novos horizontes!",
+      "Na estação você encontra os contatos e o currículo da Giovana."
+    ]
+  },
+  "bento": {
+    "nome": "Bento",
+    "falas": [
+      "Bem-vindo à biblioteca! Cada estante reúne alguns assuntos, de linguagens a monitoramento.",
+      "Pode pegar o livro que quiser. Aqui ninguém cobra multa por curiosidade."
+    ]
+  },
+  "faisca": {
+    "nome": "Faísca",
+    "falas": [
+      "Bip! Unidade jardineira e assistente de compilação.",
+      "Status: regando plantas. Aguardando próximo deploy."
+    ]
+  },
+  "marina": {
+    "nome": "Marina",
+    "falas": [
+      "Este salão conta a trajetória da Giovana.",
+      "Comece pelo mural ao fundo. Uma experiência sempre puxa a outra."
+    ]
+  },
+  "davi": {
+    "nome": "Davi",
+    "falas": [
+      "Já fiz um sistema inteiro em uma noite.",
+      "Passei as três semanas seguintes entendendo o que eu tinha escrito."
+    ]
+  },
+  "helena": {
+    "nome": "Helena",
+    "falas": [
+      "Bilhetes para LinkedIn, GitHub, e-mail e currículo!",
+      "Escolha um dos portões, ou veja todos os destinos no quadro."
+    ]
+  },
+  "gato": {
+    "nome": "Pixel",
+    "falas": [
+      "Miau.",
+      "(O gato derrubou um ponto e vírgula da mesa.)"
+    ]
+  },
+  "cachorro-casa": {
+    "nome": "Biscoito",
+    "falas": [
+      "Zzz... (O Biscoito dorme no tapete. Deve estar sonhando com um passeio sem bugs.)"
+    ]
+  },
+  "placa": {
+    "nome": "Placa da praça",
+    "falas": [
+      "Casa a noroeste: Sobre mim.\nBiblioteca ao norte: Habilidades.\nOficina a nordeste: Projetos.",
+      "Centro comunitário a oeste: Experiências.\nEstação a leste: Contato e currículo."
+    ]
+  },
+  "fonte": {
+    "nome": "Fonte",
+    "falas": [
+      "A água repete sempre o mesmo caminho, sem erro. Um belo laço infinito."
+    ]
+  },
+  "horta": {
+    "nome": "Horta",
+    "falas": [
+      "Alface, tomate e abóbora. Tudo em fase de homologação."
+    ]
+  },
+  "trem": {
+    "nome": "Trem das cinco",
+    "falas": [
+      "Toda grande jornada começa em algum lugar. Talvez a nossa comece aqui."
+    ]
+  },
+  "mesa-estudos": {
+    "nome": "Mesa de estudos",
+    "falas": [
+      "Um caderno aberto, cheio de setas e perguntas. Investigar um problema começa por fazer boas perguntas."
+    ]
+  },
+  "estante-casa": {
+    "nome": "Estante de livros",
+    "falas": [
+      "Uma prateleira inteira de literatura brasileira: Machado de Assis, Clarice Lispector, Guimarães Rosa... Entre um código e outro, a Giovana sempre tem um livro aberto."
+    ]
+  },
+  "bancada-eletronica": {
+    "nome": "Cantinho de tecnologia",
+    "falas": [
+      "Um robozinho, uma placa e alguns fios. Curiosidade também se guarda na estante."
+    ]
+  },
+  "cama": {
+    "nome": "Cama",
+    "falas": [
+      "Arrumada. Nenhum bug foi encontrado embaixo dela."
+    ]
+  },
+  "globo": {
+    "nome": "Globo",
+    "falas": [
+      "Ele gira devagar e sempre para em um lugar diferente."
+    ]
+  },
+  "mesa-leitura": {
+    "nome": "Mesa de leitura",
+    "falas": [
+      "Alguém deixou um livro aberto em “Testes de software”. Boa escolha."
+    ]
+  },
+  "estante-vazia": {
+    "nome": "Estante reservada",
+    "falas": [
+      "Espaço para o próximo assunto a aprender."
+    ]
+  },
+  "bancada-vazia": {
+    "nome": "Bancada livre",
+    "falas": [
+      "Ferramentas limpas e espaço de sobra. O próximo projeto vai morar aqui."
+    ]
+  },
+  "quadro-ideias": {
+    "nome": "Quadro de ideias",
+    "falas": [
+      "Preparar os dados, validar, medir, questionar o resultado. Depois, repetir."
+    ]
+  },
+  "palco": {
+    "nome": "Palco",
+    "falas": [
+      "O microfone está ligado. A plateia de cadeiras parece atenta."
+    ]
+  },
+  "mesa-cafe": {
+    "nome": "Mesa do café",
+    "falas": [
+      "Café passado na hora e pão de queijo. As melhores reuniões acontecem aqui."
+    ]
+  }
+}

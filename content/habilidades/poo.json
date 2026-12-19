@@ -1,0 +1,10 @@
+{
+  "id": "poo",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 330,
+  "nome": "POO",
+  "categoria": "Fundamentos",
+  "descricao": "Programação orientada a objetos: código organizado em objetos com dados e comportamentos.",
+  "contexto": "Estudado em disciplina própria na graduação em Engenharia de Software."
+}

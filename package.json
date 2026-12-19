@@ -1,0 +1,37 @@
+{
+  "name": "giovanas-world",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "painel": "vite --mode painel --open /admin/",
+    "validar": "node --experimental-strip-types tools/validar.ts",
+    "test": "vitest run",
+    "e2e": "node tools/e2e.mjs",
+    "tipos": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "arte": "python tools/arte/gerar_jogo.py",
+    "curriculo": "node tools/curriculo/gerar.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jersey-15": "^5.3.1",
+    "@fontsource/nunito-sans": "^5.3.1",
+    "@fontsource/pixelify-sans": "^5.3.1",
+    "phaser": "^3.90.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "cypress": "^16.6.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  }
+}

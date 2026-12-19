@@ -1,0 +1,649 @@
+{
+ "type": "map",
+ "version": "1.10",
+ "tiledversion": "1.11.0",
+ "orientation": "orthogonal",
+ "renderorder": "right-down",
+ "infinite": false,
+ "width": 21,
+ "height": 14,
+ "tilewidth": 16,
+ "tileheight": 16,
+ "nextlayerid": 8,
+ "nextobjectid": 42,
+ "tilesets": [],
+ "layers": [
+  {
+   "id": 1,
+   "name": "fundo",
+   "type": "imagelayer",
+   "image": "centro.png",
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 2,
+   "name": "objetos",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 1,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "microfone",
+     "type": "objeto",
+     "x": 58,
+     "y": 96,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 2,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "cadeira",
+     "type": "objeto",
+     "x": 84,
+     "y": 94,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 3,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "TROFEUS",
+     "type": "objeto",
+     "x": 288,
+     "y": 108,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 4,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "mesa_cafe",
+     "type": "objeto",
+     "x": 76,
+     "y": 178,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 5,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "banquinho",
+     "type": "objeto",
+     "x": 42,
+     "y": 176,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 6,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "banquinho",
+     "type": "objeto",
+     "x": 110,
+     "y": 176,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 7,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "mesa_leitura",
+     "type": "objeto",
+     "x": 262,
+     "y": 178,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 8,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "banquinho",
+     "type": "objeto",
+     "x": 228,
+     "y": 176,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 9,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "banquinho",
+     "type": "objeto",
+     "x": 296,
+     "y": 176,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 10,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "planta2",
+     "type": "objeto",
+     "x": 20,
+     "y": 208,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 11,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "planta3",
+     "type": "objeto",
+     "x": 316,
+     "y": 208,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 12,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "planta3",
+     "type": "objeto",
+     "x": 242,
+     "y": 82,
+     "point": true,
+     "properties": []
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 3,
+   "name": "colisoes",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 13,
+     "rotation": 0,
+     "visible": true,
+     "width": 336,
+     "height": 60,
+     "name": "",
+     "type": "colisao",
+     "x": 0,
+     "y": 0
+    },
+    {
+     "id": 14,
+     "rotation": 0,
+     "visible": true,
+     "width": 56,
+     "height": 16,
+     "name": "",
+     "type": "colisao",
+     "x": 260,
+     "y": 92
+    },
+    {
+     "id": 15,
+     "rotation": 0,
+     "visible": true,
+     "width": 108,
+     "height": 52,
+     "name": "",
+     "type": "colisao",
+     "x": 0,
+     "y": 60
+    },
+    {
+     "id": 16,
+     "rotation": 0,
+     "visible": true,
+     "width": 36,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 244,
+     "y": 160
+    },
+    {
+     "id": 17,
+     "rotation": 0,
+     "visible": true,
+     "width": 44,
+     "height": 12,
+     "name": "",
+     "type": "colisao",
+     "x": 240,
+     "y": 164
+    },
+    {
+     "id": 18,
+     "rotation": 0,
+     "visible": true,
+     "width": 8,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 292,
+     "y": 172
+    },
+    {
+     "id": 19,
+     "rotation": 0,
+     "visible": true,
+     "width": 8,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 224,
+     "y": 172
+    },
+    {
+     "id": 20,
+     "rotation": 0,
+     "visible": true,
+     "width": 12,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 36,
+     "y": 172
+    },
+    {
+     "id": 21,
+     "rotation": 0,
+     "visible": true,
+     "width": 12,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 104,
+     "y": 172
+    },
+    {
+     "id": 22,
+     "rotation": 0,
+     "visible": true,
+     "width": 40,
+     "height": 20,
+     "name": "",
+     "type": "colisao",
+     "x": 56,
+     "y": 160
+    },
+    {
+     "id": 23,
+     "rotation": 0,
+     "visible": true,
+     "width": 36,
+     "height": 4,
+     "name": "",
+     "type": "colisao",
+     "x": 244,
+     "y": 176
+    },
+    {
+     "id": 24,
+     "rotation": 0,
+     "visible": true,
+     "width": 16,
+     "height": 8,
+     "name": "",
+     "type": "colisao",
+     "x": 12,
+     "y": 200
+    },
+    {
+     "id": 25,
+     "rotation": 0,
+     "visible": true,
+     "width": 16,
+     "height": 8,
+     "name": "",
+     "type": "colisao",
+     "x": 308,
+     "y": 200
+    },
+    {
+     "id": 26,
+     "rotation": 0,
+     "visible": true,
+     "width": 8,
+     "height": 156,
+     "name": "",
+     "type": "colisao",
+     "x": 328,
+     "y": 60
+    },
+    {
+     "id": 27,
+     "rotation": 0,
+     "visible": true,
+     "width": 8,
+     "height": 104,
+     "name": "",
+     "type": "colisao",
+     "x": 0,
+     "y": 112
+    },
+    {
+     "id": 28,
+     "rotation": 0,
+     "visible": true,
+     "width": 152,
+     "height": 8,
+     "name": "",
+     "type": "colisao",
+     "x": 0,
+     "y": 216
+    },
+    {
+     "id": 29,
+     "rotation": 0,
+     "visible": true,
+     "width": 152,
+     "height": 8,
+     "name": "",
+     "type": "colisao",
+     "x": 184,
+     "y": 216
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 4,
+   "name": "interacoes",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 30,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "palco",
+     "type": "fala",
+     "x": 58,
+     "y": 120,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 22
+      }
+     ]
+    },
+    {
+     "id": 31,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "experiencias",
+     "type": "janela",
+     "x": 168,
+     "y": 68,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 30
+      }
+     ]
+    },
+    {
+     "id": 32,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "premiacoes",
+     "type": "janela",
+     "x": 288,
+     "y": 116,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 22
+      }
+     ]
+    },
+    {
+     "id": 33,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "dir@42,171,177",
+     "type": "assento",
+     "x": 42,
+     "y": 185,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 12
+      }
+     ]
+    },
+    {
+     "id": 34,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "esq@110,171,177",
+     "type": "assento",
+     "x": 110,
+     "y": 185,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 12
+      }
+     ]
+    },
+    {
+     "id": 35,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "mesa-cafe",
+     "type": "fala",
+     "x": 76,
+     "y": 186,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 22
+      }
+     ]
+    },
+    {
+     "id": 36,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "dir@228,171,177",
+     "type": "assento",
+     "x": 228,
+     "y": 185,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 12
+      }
+     ]
+    },
+    {
+     "id": 37,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "esq@296,171,177",
+     "type": "assento",
+     "x": 296,
+     "y": 185,
+     "point": true,
+     "properties": [
+      {
+       "name": "raio",
+       "type": "float",
+       "value": 12
+      }
+     ]
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 5,
+   "name": "moradores",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 38,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "marina",
+     "type": "marina",
+     "x": 228,
+     "y": 112,
+     "point": true,
+     "properties": []
+    },
+    {
+     "id": 39,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "davi",
+     "type": "davi",
+     "x": 130,
+     "y": 160,
+     "point": true,
+     "properties": [
+      {
+       "name": "rota",
+       "type": "float",
+       "value": 26
+      }
+     ]
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 6,
+   "name": "entradas",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 40,
+     "rotation": 0,
+     "visible": true,
+     "width": 0,
+     "height": 0,
+     "name": "porta",
+     "type": "entrada",
+     "x": 168,
+     "y": 204,
+     "point": true
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "id": 7,
+   "name": "portas",
+   "type": "objectgroup",
+   "draworder": "index",
+   "objects": [
+    {
+     "id": 41,
+     "rotation": 0,
+     "visible": true,
+     "width": 32,
+     "height": 11,
+     "name": "vila",
+     "type": "porta",
+     "x": 152,
+     "y": 213
+    }
+   ],
+   "opacity": 1,
+   "visible": true,
+   "x": 0,
+   "y": 0
+  }
+ ]
+}

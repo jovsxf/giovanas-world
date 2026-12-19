@@ -1,0 +1,10 @@
+{
+  "id": "pgtap",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 197,
+  "nome": "pgTAP",
+  "categoria": "Testes",
+  "descricao": "Testes escritos em SQL, direto no PostgreSQL.",
+  "contexto": "Testes do banco e das permissões por perfil (RLS) do Sistema PACHECO!."
+}

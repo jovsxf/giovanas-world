@@ -1,0 +1,60 @@
+{
+  "id": "agenda-facil",
+  "ativo": true,
+  "destaque": true,
+  "ordem": 30,
+  "nome": "Agenda Fácil",
+  "contexto": "Aplicação web fullstack, projeto em equipe",
+  "disciplina": "Engenharia de Produto de Software",
+  "periodo": {
+    "inicio": null,
+    "fim": null,
+    "atual": false
+  },
+  "objetivo": null,
+  "descricao": "Aplicação de agendamento com integração entre frontend e backend.",
+  "tecnologias": [
+    "Spring Boot",
+    "Java",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Docker",
+    "GitHub Actions",
+    "Jest",
+    "Cypress",
+    "Render",
+    "Vercel"
+  ],
+  "participacao": null,
+  "contribuicoes": [
+    "Desenvolvimento de funcionalidades da aplicação",
+    "Integração entre frontend e backend",
+    "Pipeline de CI/CD com GitHub Actions",
+    "Testes end-to-end com Cypress",
+    "Participação no processo de deploy"
+  ],
+  "funcionalidades": [
+    "Autenticação",
+    "Gerenciamento de serviços"
+  ],
+  "desafios": [],
+  "aprendizados": [],
+  "imagens": [
+    {
+      "arquivo": "conteudo/agenda-facil-inicio.png",
+      "descricao": "Página inicial do Agenda Fácil, com as categorias de serviço"
+    },
+    {
+      "arquivo": "conteudo/agenda-facil-categoria.png",
+      "descricao": "Página da categoria Beleza e Estética, com busca e lista de estabelecimentos"
+    },
+    {
+      "arquivo": "conteudo/agenda-facil-login.png",
+      "descricao": "Tela de login do Agenda Fácil"
+    }
+  ],
+  "links": [],
+  "observacao": "As telas usam dados de teste."
+}

@@ -1,0 +1,10 @@
+{
+  "id": "typescript",
+  "ativo": true,
+  "destaque": false,
+  "ordem": 40,
+  "nome": "TypeScript",
+  "categoria": "Linguagens",
+  "descricao": "JavaScript com tipos, que ajuda a encontrar erros antes da execução.",
+  "contexto": "Linguagem em que este jogo foi construído."
+}
